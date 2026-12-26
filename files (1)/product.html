@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Velour — Rosewood | Kallova</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  .pd-grid{ display:grid; grid-template-columns:1fr 1fr; gap:70px; align-items:flex-start; }
+  @media(max-width:860px){ .pd-grid{ grid-template-columns:1fr; gap:40px; } }
+  .pd-stage{ border-radius:var(--curve-lg); background:linear-gradient(160deg, var(--sand), var(--peach)); aspect-ratio:1/1; display:flex; align-items:center; justify-content:center; position:relative; overflow:hidden; }
+  .pd-stage svg{ width:42%; transition:transform 1s var(--ease); animation:float 5s ease-in-out infinite; }
+  @keyframes float{ 0%,100%{ transform:translateY(0);} 50%{ transform:translateY(-14px);} }
+  .swatch-group{ display:flex; gap:14px; margin:18px 0 30px; }
+  .related-strip{ display:grid; grid-template-columns:repeat(4,1fr); gap:22px; }
+  @media(max-width:780px){ .related-strip{ grid-template-columns:repeat(2,1fr);} }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html" class="nav__logo">Kallova</a>
+  <ul class="nav__links">
+    <li><a href="shop.html">Shop</a></li>
+    <li><a href="shop.html#glosses">Glosses</a></li>
+    <li><a href="shop.html#skincare">Skincare</a></li>
+    <li><a href="about.html">Our Story</a></li>
+  </ul>
+  <div class="nav__actions">
+    <button class="nav__burger">☰</button>
+    <a href="cart.html" class="nav__bag">Bag (<span data-bag-count>0</span>)</a>
+  </div>
+</nav>
+
+<section class="section">
+  <div class="wrap">
+    <p class="crumb reveal" style="margin-bottom:36px;"><a href="shop.html">Shop</a> / <a href="shop.html#glosses">Lip Glosses</a> / Velour — Rosewood</p>
+
+    <div class="pd-grid">
+      <div class="reveal pd-stage" data-bottle-tint>
+        <svg viewBox="0 0 120 160">
+          <path d="M60 6 C90 6 96 34 88 54 C104 70 108 112 108 128 C108 150 90 156 60 156 C30 156 12 150 12 128 C12 112 16 70 32 54 C24 34 30 6 60 6 Z" fill="#8B5A55" id="pdBottleFill"/>
+          <rect x="44" y="0" width="32" height="18" rx="9" fill="#4A3F32"/>
+          <rect x="-40" y="0" width="24" height="160" fill="#fff" opacity=".28" transform="skewX(-12)"/>
+        </svg>
+      </div>
+
+      <div class="reveal reveal-delay-1">
+        <p class="eyebrow" style="margin-bottom:14px;">Lip Gloss</p>
+        <h1 style="font-size:clamp(30px,3.6vw,46px); margin-bottom:10px;">Velour</h1>
+        <p id="shadeLabel" class="lede" style="font-size:20px; margin-bottom:24px;">Rosewood</p>
+        <p style="color:var(--stone); line-height:1.8; max-width:440px; margin-bottom:8px;">
+          A high-shine, non-sticky gloss housed in our signature sculpted bottle. Buildable color,
+          a faint warmth on the lips, and a shape you'll want sitting out on the counter.
+        </p>
+
+        <p class="eyebrow" style="margin-top:30px; margin-bottom:4px;">Shade</p>
+        <div class="swatch-group" data-label-target="#shadeLabel">
+          <div class="swatch active" style="background:#8B5A55;" data-shade-name="Rosewood" data-hue="0"></div>
+          <div class="swatch" style="background:#F8D3BB;" data-shade-name="Nude" data-hue="20"></div>
+          <div class="swatch" style="background:#6B1F2A;" data-shade-name="Burgundy" data-hue="-30"></div>
+          <div class="swatch" style="background:#F4E5D9;" data-shade-name="Sheer Peach" data-hue="40"></div>
+        </div>
+
+        <div style="display:flex; align-items:center; gap:24px; margin:30px 0;">
+          <span style="font-size:26px; font-family:var(--font-display);">$26</span>
+        </div>
+
+        <button class="btn btn--dark btn--full" data-add-to-bag="Velour Rosewood">Add to Bag</button>
+
+        <div style="margin-top:44px;">
+          <div class="accordion-item open">
+            <button class="accordion-head">Details <span class="accordion-plus">+</span></button>
+            <div class="accordion-body"><p>Sculpted, refillable glass bottle. 4.2g / 0.15oz. Doe-foot applicator for precise, buildable application.</p></div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-head">Ingredients <span class="accordion-plus">+</span></button>
+            <div class="accordion-body"><p>Formulated with squalane, castor seed oil, and vitamin E. Free of parabens, sulfates, and phthalates.</p></div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-head">How to Use <span class="accordion-plus">+</span></button>
+            <div class="accordion-body"><p>Apply directly to bare lips or over lipstick. Layer for a deeper wash of color and shine.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--sand); padding-top:70px;">
+  <div class="wrap">
+    <div class="reveal" style="margin-bottom:40px;">
+      <p class="eyebrow">Complete the Look</p>
+      <h2 style="font-size:clamp(24px,2.8vw,34px); margin-top:8px;">Pairs well with</h2>
+    </div>
+    <div class="related-strip">
+      <a href="product.html?id=cloud-cream" class="card bottle-card reveal">
+        <div class="card__stage"><svg viewBox="0 0 120 160" width="58%" class="bottle-svg"><rect x="18" y="50" width="84" height="90" rx="34" fill="#F4E5D9"/><ellipse cx="60" cy="46" rx="42" ry="18" fill="#978671"/></svg></div>
+        <p class="card__name">Cloud Cream</p><p class="card__meta">Moisturizer</p>
+        <div class="card__row"><span class="card__price">$42</span><span class="card__add" data-add-to-bag="Cloud Cream">+</span></div>
+      </a>
+      <a href="product.html?id=petal-balm" class="card bottle-card reveal reveal-delay-1">
+        <div class="card__stage"><svg viewBox="0 0 120 160" width="55%" class="bottle-svg"><circle cx="60" cy="90" r="46" fill="#EBDFCE"/><rect x="34" y="10" width="52" height="30" rx="15" fill="#8B5A55"/></svg></div>
+        <p class="card__name">Petal Lip Balm</p><p class="card__meta">Overnight Treatment</p>
+        <div class="card__row"><span class="card__price">$22</span><span class="card__add" data-add-to-bag="Petal Lip Balm">+</span></div>
+      </a>
+      <a href="product.html?id=veil-spf" class="card bottle-card reveal reveal-delay-2">
+        <div class="card__stage"><svg viewBox="0 0 120 160" width="58%" class="bottle-svg"><rect x="24" y="26" width="72" height="114" rx="36" fill="#F8D3BB"/><rect x="38" y="0" width="44" height="32" rx="16" fill="#978671"/></svg></div>
+        <p class="card__name">Veil SPF 50</p><p class="card__meta">Daily Sunscreen</p>
+        <div class="card__row"><span class="card__price">$38</span><span class="card__add" data-add-to-bag="Veil SPF 50">+</span></div>
+      </a>
+      <a href="product.html?id=velour-nude" class="card bottle-card reveal reveal-delay-3">
+        <div class="card__stage"><svg viewBox="0 0 120 160" width="60%" class="bottle-svg"><path d="M60 6 C90 6 96 34 88 54 C104 70 108 112 108 128 C108 150 90 156 60 156 C30 156 12 150 12 128 C12 112 16 70 32 54 C24 34 30 6 60 6 Z" fill="#F8D3BB"/><rect x="44" y="0" width="32" height="18" rx="9" fill="#4A3F32"/></svg></div>
+        <p class="card__name">Velour — Nude</p><p class="card__meta">Sheer Gloss</p>
+        <div class="card__row"><span class="card__price">$26</span><span class="card__add" data-add-to-bag="Velour Nude">+</span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__logo">Kallova</div>
+    <div class="footer__cols">
+      <div class="footer__col"><h4>Shop</h4><a href="shop.html#glosses">Lip Glosses</a><a href="shop.html#skincare">Skincare</a></div>
+      <div class="footer__col"><h4>Kallova</h4><a href="about.html">Our Story</a></div>
+      <div class="footer__col"><h4>Support</h4><a href="cart.html">Your Bag</a><a href="#">Contact</a></div>
+      <div class="footer__col"><h4>Stay in Touch</h4><p>Notes on new shapes and shades — occasionally, never often.</p></div>
+    </div>
+    <div class="footer__bottom"><span>© 2026 Kallova. All rights reserved.</span><span>kallos + tva</span></div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+<script>
+  document.querySelectorAll('.swatch').forEach(s=>{
+    s.addEventListener('click', ()=>{
+      const fill = getComputedStyle(s).backgroundColor;
+      const bottle = document.getElementById('pdBottleFill');
+      if(bottle) bottle.setAttribute('fill', fill);
+    });
+  });
+</script>
+</body>
+</html>

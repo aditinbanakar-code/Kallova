@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kallova — A New Era of Skin Wellness</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html" class="nav__logo">Kallova</a>
+  <ul class="nav__links">
+    <li><a href="shop.html">Shop</a></li>
+    <li><a href="shop.html#glosses">Glosses</a></li>
+    <li><a href="shop.html#skincare">Skincare</a></li>
+    <li><a href="about.html">Our Story</a></li>
+  </ul>
+  <div class="nav__actions">
+    <button class="nav__burger">☰</button>
+    <a href="cart.html" class="nav__bag">Bag (<span data-bag-count>0</span>)</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="section" style="padding-top:60px;">
+  <div class="wrap" style="display:grid; grid-template-columns:1.05fr 1fr; gap:60px; align-items:center;">
+    <div class="reveal">
+      <p class="eyebrow" style="margin-bottom:18px;">Global Skin Wellness</p>
+      <h1 style="font-size:clamp(40px,5.4vw,74px); margin-bottom:24px;">Beauty, in its <span class="lede">essential</span> form.</h1>
+      <p style="font-size:17px; color:var(--stone); max-width:440px; line-height:1.7; margin-bottom:36px;">
+        Sculptural lip glosses and a full skincare wardrobe, shaped like something worth keeping.
+        Minimal ingredients. Maximal shape.
+      </p>
+      <div style="display:flex; gap:16px; flex-wrap:wrap;">
+        <a href="shop.html" class="btn btn--dark">Shop the Collection</a>
+        <a href="about.html" class="btn btn--outline">Our Story</a>
+      </div>
+    </div>
+    <div class="reveal reveal-delay-1 photo photo--figure" data-caption="The Face of Kallova" style="aspect-ratio:4/5; padding-bottom:0;">
+      <svg viewBox="0 0 320 420" style="width:78%; opacity:.9;">
+        <defs>
+          <linearGradient id="figGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#FBF6EF" stop-opacity=".9"/>
+            <stop offset="100%" stop-color="#B2BDA3" stop-opacity=".55"/>
+          </linearGradient>
+        </defs>
+        <ellipse cx="160" cy="120" rx="70" ry="82" fill="url(#figGrad)"/>
+        <path d="M60 420 C60 260 260 260 260 420 Z" fill="url(#figGrad)"/>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<svg class="curve-divider" viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0,60 C360,140 1080,-20 1440,60 L1440,120 L0,120 Z" fill="var(--sand)"/></svg>
+
+<!-- PRODUCT HIGHLIGHTS -->
+<section class="section" style="background:var(--sand); padding-top:60px;">
+  <div class="wrap">
+    <div class="reveal" style="text-align:center; margin-bottom:60px;">
+      <p class="eyebrow">Signature Shapes</p>
+      <h2 style="font-size:clamp(28px,3.4vw,42px); margin-top:10px;">Two collections. One silhouette language.</h2>
+    </div>
+
+    <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:22px;">
+      <!-- Gloss 1 -->
+      <a href="product.html?id=velour-nude" class="card bottle-card reveal">
+        <div class="card__stage">
+          <svg viewBox="0 0 120 160" width="60%" class="bottle-svg">
+            <defs><clipPath id="clipA"><path d="M60 6 C90 6 96 34 88 54 C104 70 108 112 108 128 C108 150 90 156 60 156 C30 156 12 150 12 128 C12 112 16 70 32 54 C24 34 30 6 60 6 Z"/></clipPath></defs>
+            <path d="M60 6 C90 6 96 34 88 54 C104 70 108 112 108 128 C108 150 90 156 60 156 C30 156 12 150 12 128 C12 112 16 70 32 54 C24 34 30 6 60 6 Z" fill="#F8D3BB"/>
+            <rect x="12" y="6" width="96" height="150" fill="#4A3F32" opacity=".08" clip-path="url(#clipA)"/>
+            <rect x="44" y="0" width="32" height="18" rx="9" fill="#4A3F32"/>
+            <rect class="bottle-shine" x="-40" y="0" width="24" height="160" fill="#fff" opacity=".35" transform="skewX(-12)" clip-path="url(#clipA)"/>
+          </svg>
+        </div>
+        <p class="card__name">Velour — Nude</p>
+        <p class="card__meta">Sheer Gloss</p>
+        <div class="card__row"><span class="card__price">$26</span><span class="card__add" data-add-to-bag="Velour Nude">+</span></div>
+      </a>
+
+      <!-- Gloss 2 -->
+      <a href="product.html?id=velour-rosewood" class="card bottle-card reveal reveal-delay-1">
+        <div class="card__stage">
+          <svg viewBox="0 0 120 160" width="60%" class="bottle-svg">
+            <path d="M60 6 C90 6 96 34 88 54 C104 70 108 112 108 128 C108 150 90 156 60 156 C30 156 12 150 12 128 C12 112 16 70 32 54 C24 34 30 6 60 6 Z" fill="#8B5A55"/>
+            <rect x="44" y="0" width="32" height="18" rx="9" fill="#4A3F32"/>
+            <rect class="bottle-shine" x="-40" y="0" width="24" height="160" fill="#fff" opacity=".3" transform="skewX(-12)"/>
+          </svg>
+        </div>
+        <p class="card__name">Velour — Rosewood</p>
+        <p class="card__meta">Sheer Gloss</p>
+        <div class="card__row"><span class="card__price">$26</span><span class="card__add" data-add-to-bag="Velour Rosewood">+</span></div>
+      </a>
+
+      <!-- Skincare 1 -->
+      <a href="product.html?id=barrier-serum" class="card bottle-card reveal reveal-delay-2">
+        <div class="card__stage">
+          <svg viewBox="0 0 120 160" width="58%" class="bottle-svg">
+            <rect x="20" y="30" width="80" height="110" rx="40" fill="#EBDFCE"/>
+            <rect x="34" y="0" width="52" height="40" rx="20" fill="#B2BDA3"/>
+            <rect class="bottle-shine" x="-40" y="0" width="20" height="160" fill="#fff" opacity=".4" transform="skewX(-12)"/>
+          </svg>
+        </div>
+        <p class="card__name">Barrier Serum</p>
+        <p class="card__meta">Skincare</p>
+        <div class="card__row"><span class="card__price">$48</span><span class="card__add" data-add-to-bag="Barrier Serum">+</span></div>
+      </a>
+
+      <!-- Skincare 2 -->
+      <a href="product.html?id=cloud-cream" class="card bottle-card reveal reveal-delay-3">
+        <div class="card__stage">
+          <svg viewBox="0 0 120 160" width="58%" class="bottle-svg">
+            <rect x="18" y="50" width="84" height="90" rx="34" fill="#F4E5D9"/>
+            <ellipse cx="60" cy="46" rx="42" ry="18" fill="#978671"/>
+            <rect class="bottle-shine" x="-40" y="0" width="20" height="160" fill="#fff" opacity=".4" transform="skewX(-12)"/>
+          </svg>
+        </div>
+        <p class="card__name">Cloud Cream</p>
+        <p class="card__meta">Moisturizer</p>
+        <div class="card__row"><span class="card__price">$42</span><span class="card__add" data-add-to-bag="Cloud Cream">+</span></div>
+      </a>
+    </div>
+
+    <div class="reveal" style="text-align:center; margin-top:50px;">
+      <a href="shop.html" class="btn btn--outline">View Full Collection</a>
+    </div>
+  </div>
+</section>
+
+<!-- BRAND STORY / NAME ORIGIN -->
+<section class="section">
+  <div class="wrap">
+    <div class="story reveal">
+      <p class="eyebrow">Where the Name Comes From</p>
+      <p>The name <strong>Kallova</strong> is a seamless fusion of ancient Greek and Sanskrit philosophies.
+      It brings together <strong>kallos</strong> — the Greek concept of essential beauty —
+      and <strong>tva</strong> — the Sanskrit root for skin — to define a new era of
+      global, minimalist skin wellness.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CAMPAIGN GALLERY -->
+<section class="section" style="background:var(--sand); padding-top:70px;">
+  <div class="wrap">
+    <div class="reveal" style="margin-bottom:50px; text-align:center;">
+      <p class="eyebrow">The Cast</p>
+      <h2 style="font-size:clamp(26px,3vw,38px); margin-top:10px;">Worn differently, by everyone.</h2>
+    </div>
+    <div style="display:grid; grid-template-columns:1.2fr 1fr 1fr; gap:22px;">
+      <div class="photo reveal" data-caption="Rosewood, on Mara" style="aspect-ratio:3/4;"></div>
+      <div class="photo reveal reveal-delay-1" data-caption="Barrier Serum, on Théa" style="aspect-ratio:3/4; background:linear-gradient(155deg, var(--peach), var(--sage));"></div>
+      <div class="photo reveal reveal-delay-2" data-caption="Nude, on Imani" style="aspect-ratio:3/4; background:linear-gradient(155deg, var(--sage), var(--sand));"></div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__logo">Kallova</div>
+    <div class="footer__cols">
+      <div class="footer__col">
+        <h4>Shop</h4>
+        <a href="shop.html#glosses">Lip Glosses</a>
+        <a href="shop.html#skincare">Skincare</a>
+        <a href="shop.html">All Products</a>
+      </div>
+      <div class="footer__col">
+        <h4>Kallova</h4>
+        <a href="about.html">Our Story</a>
+        <a href="about.html">Ingredients Philosophy</a>
+      </div>
+      <div class="footer__col">
+        <h4>Support</h4>
+        <a href="cart.html">Your Bag</a>
+        <a href="#">Shipping</a>
+        <a href="#">Contact</a>
+      </div>
+      <div class="footer__col">
+        <h4>Stay in Touch</h4>
+        <p>Notes on new shapes, shades, and skin science — occasionally, never often.</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Kallova. All rights reserved.</span>
+      <span>kallos + tva</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>

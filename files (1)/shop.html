@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop — Kallova</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  .filters{ display:flex; gap:14px; justify-content:center; margin-bottom:56px; flex-wrap:wrap; }
+  .filter-btn{ padding:10px 24px; border-radius:var(--curve-pill); border:1px solid var(--stone); font-family:var(--font-label); font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--bark); transition:all .3s var(--ease); }
+  .filter-btn.active, .filter-btn:hover{ background:var(--bark); color:var(--cream); border-color:var(--bark); }
+  .grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:24px; }
+  @media(max-width:1000px){ .grid{ grid-template-columns:repeat(2,1fr);} }
+  @media(max-width:560px){ .grid{ grid-template-columns:1fr;} }
+  .grid-section-title{ margin:70px 0 30px; }
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <a href="index.html" class="nav__logo">Kallova</a>
+  <ul class="nav__links">
+    <li><a href="shop.html">Shop</a></li>
+    <li><a href="shop.html#glosses">Glosses</a></li>
+    <li><a href="shop.html#skincare">Skincare</a></li>
+    <li><a href="about.html">Our Story</a></li>
+  </ul>
+  <div class="nav__actions">
+    <button class="nav__burger">☰</button>
+    <a href="cart.html" class="nav__bag">Bag (<span data-bag-count>0</span>)</a>
+  </div>
+</nav>
+
+<header class="section" style="padding-bottom:0; text-align:center;">
+  <div class="wrap">
+    <p class="eyebrow reveal">The Full Collection</p>
+    <h1 class="reveal" style="font-size:clamp(32px,4.6vw,56px); margin:14px 0 20px;">Shapes worth collecting.</h1>
+    <p class="reveal lede" style="font-size:18px; max-width:520px; margin:0 auto 50px;">Every gloss and every jar shares one silhouette language — soft, rounded, unmistakably Kallova.</p>
+
+    <div class="filters reveal">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="gloss">Lip Glosses</button>
+      <button class="filter-btn" data-filter="skin">Skincare</button>
+    </div>
+  </div>
+</header>
+
+<section class="section" style="padding-top:0;">
+  <div class="wrap">
+
+    <h2 id="glosses" class="grid-section-title reveal" style="font-size:26px;">Lip Glosses</h2>
+    <div class="grid" data-group="gloss">
+
+      <a href="product.html?id=velour-nude" class="card bottle-card reveal">
+        <div class="card__stage">
+          <svg viewBox="0 0 120 160" width="60%" class="bottle-svg">
+            <path d="M60 6 C90 6 96 34 88 54 C104 70 108 112 108 128 C108 150 90 156 60 156 C30 156 12 150 12 128 C12 112 16 70 32 54 C24 34 30 6 60 6 Z" fill="#F8D3BB"/>
+            <rect x="44" y="0" width="32" height="18" rx="9" fill="#4A3F32"/>
+            <rect class="bottle-shine" x="-40" y="0" width="24" height="160" fill="#fff" opacity=".35" transform="skewX(-12)"/>
+          </svg>
+        </div>
+        <p class="card__name">Velour — Nude</p>
+        <p class="card__meta">Sheer Gloss</p>
+        <div class="card__row"><span class="card__price">$26</span><span class="card__add" data-add-to-bag="Velour Nude">+</span></div>
+      </a>
+
+      <a href="product.html?id=velour-rosewood" class="card bottle-card reveal reveal-delay-1">
+        <div class="card__stage">
+          <svg viewBox="0 0 120 160" width="60%" class="bottle-svg">
+            <path d="M60 6 C90 6 96 34 88 54 C104 70 108 112 108 128 C108 150 90 156 60 156 C30 156 12 150 12 128 C12 112 16 70 32 54 C24 34 30 6 60 6 Z" fill="#8B5A55"/>
+            <rect x="44" y="0" width="32" height="18" rx="9" fill="#4A3F32"/>
+            <rect class="bottle-shine" x="-40" y="0" width="24" height="160" fill="#fff" opacity=".3" transform="skewX(-12)"/>
+          </svg>
+        </div>
+        <p class="card__name">Velour — Rosewood</p>
+        <p class="card__meta">Sheer Gloss</p>
+        <div class="card__row"><span class="card__price">$26</span><span class="card__add" data-add-to-bag="Velour Rosewood">+</span></div>
+      </a>
+
+      <a href="product.html?id=velour-burgundy" class="card bottle-card reveal reveal-delay-2">
+        <div class="card__stage">
+          <svg viewBox="0 0 120 160" width="60%" class="bottle-svg">
+            <path d="M60 6 C90 6 96 34 88 54 C104 70 108 112 108 128 C108 150 90 156 60 156 C30 156 12 150 12 128 C12 112 16 70 32 54 C24 34 30 6 60 6 Z" fill="#6B1F2A"/>
+            <rect x="44" y="0" width="32" height="18" rx="9" fill="#4A3F32"/>
+            <rect class="bottle-shine" x="-40" y="0" width="24" height="160" fill="#fff" opacity=".3" transform="skewX(-12)"/>
+          </svg>
+        </div>
+        <p class="card__name">Velour — Burgundy</p>
+        <p class="card__meta">High-Shine Gloss</p>
+        <div class="card__row"><span class="card__price">$26</span><span class="card__add" data-add-to-bag="Velour Burgundy">+</span></div>
+      </a>
+
+      <a href="product.html?id=velour-peach" class="card bottle-card reveal reveal-delay-3">
+        <div class="card__stage">
+          <svg viewBox="0 0 120 160" width="60%" class="bottle-svg">
+            <path d="M60 6 C90 6 96 34 88 54 C104 70 108 112 108 128 C108 150 90 156 60 156 C30 156 12 150 12 128 C12 112 16 70 32 54 C24 34 30 6 60 6 Z" fill="#F4E5D9"/>
+            <rect x="44" y="0" width="32" height="18" rx="9" fill="#4A3F32"/>
+            <rect class="bottle-shine" x="-40" y="0" width="24" height="160" fill="#fff" opacity=".4" transform="skewX(-12)"/>
+          </svg>
+        </div>
+        <p class="card__name">Velour — Sheer Peach</p>
+        <p class="card__meta">Sheer Gloss</p>
+        <div class="card__row"><span class="card__price">$26</span><span class="card__add" data-add-to-bag="Velour Sheer Peach">+</span></div>
+      </a>
+    </div>
+
+    <h2 id="skincare" class="grid-section-title reveal" style="font-size:26px;">Skincare</h2>
+    <div class="grid" data-group="skin">
+
+      <a href="product.html?id=cloud-cleanser" class="card bottle-card reveal">
+        <div class="card__stage">
+          <svg viewBox="0 0 120 160" width="58%" class="bottle-svg">
+            <rect x="26" y="20" width="68" height="120" rx="34" fill="#EBDFCE"/>
+            <rect x="40" y="0" width="40" height="30" rx="15" fill="#978671"/>
+            <rect class="bottle-shine" x="-40" y="0" width="20" height="160" fill="#fff" opacity=".4" transform="skewX(-12)"/>
+          </svg>
+        </div>
+        <p class="card__name">Cloud Cleanser</p>
+        <p class="card__meta">Cream Cleanser</p>
+        <div class="card__row"><span class="card__price">$34</span><span class="card__add" data-add-to-bag="Cloud Cleanser">+</span></div>
+      </a>
+
+      <a href="product.html?id=cloud-cream" class="card bottle-card reveal reveal-delay-1">
+        <div class="card__stage">
+          <svg viewBox="0 0 120 160" width="58%" class="bottle-svg">
+            <rect x="18" y="50" width="84" height="90" rx="34" fill="#F4E5D9"/>
+            <ellipse cx="60" cy="46" rx="42" ry="18" fill="#978671"/>
+            <rect class="bottle-shine" x="-40" y="0" width="20" height="160" fill="#fff" opacity=".4" transform="skewX(-12)"/>
+          </svg>
+        </div>
+        <p class="card__name">Cloud Cream</p>
+        <p class="card__meta">Moisturizer</p>
+        <div class="card__row"><span class="card__price">$42</span><span class="card__add" data-add-to-bag="Cloud Cream">+</span></div>
+      </a>
+
+      <a href="product.html?id=barrier-serum" class="card bottle-card reveal reveal-delay-2">
+        <div class="card__stage">
+          <svg viewBox="0 0 120 160" width="58%" class="bottle-svg">
+            <rect x="20" y="30" width="80" height="110" rx="40" fill="#B2BDA3"/>
+            <rect x="34" y="0" width="52" height="40" rx="20" fill="#4A3F32"/>
+            <rect class="bottle-shine" x="-40" y="0" width="20" height="160" fill="#fff" opacity=".4" transform="skewX(-12)"/>
+          </svg>
+        </div>
+        <p class="card__name">Barrier Serum</p>
+        <p class="card__meta">Concentrate</p>
+        <div class="card__row"><span class="card__price">$48</span><span class="card__add" data-add-to-bag="Barrier Serum">+</span></div>
+      </a>
+
+      <a href="product.html?id=veil-spf" class="card bottle-card reveal reveal-delay-3">
+        <div class="card__stage">
+          <svg viewBox="0 0 120 160" width="58%" class="bottle-svg">
+            <rect x="24" y="26" width="72" height="114" rx="36" fill="#F8D3BB"/>
+            <rect x="38" y="0" width="44" height="32" rx="16" fill="#978671"/>
+            <rect class="bottle-shine" x="-40" y="0" width="20" height="160" fill="#fff" opacity=".4" transform="skewX(-12)"/>
+          </svg>
+        </div>
+        <p class="card__name">Veil SPF 50</p>
+        <p class="card__meta">Daily Sunscreen</p>
+        <div class="card__row"><span class="card__price">$38</span><span class="card__add" data-add-to-bag="Veil SPF 50">+</span></div>
+      </a>
+
+      <a href="product.html?id=petal-balm" class="card bottle-card reveal">
+        <div class="card__stage">
+          <svg viewBox="0 0 120 160" width="55%" class="bottle-svg">
+            <circle cx="60" cy="90" r="46" fill="#EBDFCE"/>
+            <rect x="34" y="10" width="52" height="30" rx="15" fill="#8B5A55"/>
+            <rect class="bottle-shine" x="-40" y="0" width="20" height="160" fill="#fff" opacity=".4" transform="skewX(-12)"/>
+          </svg>
+        </div>
+        <p class="card__name">Petal Lip Balm</p>
+        <p class="card__meta">Overnight Treatment</p>
+        <div class="card__row"><span class="card__price">$22</span><span class="card__add" data-add-to-bag="Petal Lip Balm">+</span></div>
+      </a>
+
+      <a href="product.html?id=dew-mist" class="card bottle-card reveal reveal-delay-1">
+        <div class="card__stage">
+          <svg viewBox="0 0 120 160" width="55%" class="bottle-svg">
+            <rect x="30" y="18" width="60" height="122" rx="30" fill="#B2BDA3"/>
+            <rect x="42" y="0" width="36" height="26" rx="13" fill="#4A3F32"/>
+            <rect class="bottle-shine" x="-40" y="0" width="20" height="160" fill="#fff" opacity=".4" transform="skewX(-12)"/>
+          </svg>
+        </div>
+        <p class="card__name">Dew Setting Mist</p>
+        <p class="card__meta">Finishing Spray</p>
+        <div class="card__row"><span class="card__price">$30</span><span class="card__add" data-add-to-bag="Dew Setting Mist">+</span></div>
+      </a>
+
+      <a href="product.html?id=silk-toner" class="card bottle-card reveal reveal-delay-2">
+        <div class="card__stage">
+          <svg viewBox="0 0 120 160" width="55%" class="bottle-svg">
+            <rect x="28" y="20" width="64" height="120" rx="32" fill="#F4E5D9"/>
+            <rect x="42" y="0" width="36" height="28" rx="14" fill="#978671"/>
+            <rect class="bottle-shine" x="-40" y="0" width="20" height="160" fill="#fff" opacity=".4" transform="skewX(-12)"/>
+          </svg>
+        </div>
+        <p class="card__name">Silk Toner</p>
+        <p class="card__meta">Hydrating Essence</p>
+        <div class="card__row"><span class="card__price">$32</span><span class="card__add" data-add-to-bag="Silk Toner">+</span></div>
+      </a>
+
+      <a href="product.html?id=hush-eye-cream" class="card bottle-card reveal reveal-delay-3">
+        <div class="card__stage">
+          <svg viewBox="0 0 120 160" width="50%" class="bottle-svg">
+            <circle cx="60" cy="90" r="40" fill="#F8D3BB"/>
+            <rect x="36" y="14" width="48" height="26" rx="13" fill="#8B5A55"/>
+            <rect class="bottle-shine" x="-40" y="0" width="20" height="160" fill="#fff" opacity=".4" transform="skewX(-12)"/>
+          </svg>
+        </div>
+        <p class="card__name">Hush Eye Cream</p>
+        <p class="card__meta">Depuffing Treatment</p>
+        <div class="card__row"><span class="card__price">$44</span><span class="card__add" data-add-to-bag="Hush Eye Cream">+</span></div>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__logo">Kallova</div>
+    <div class="footer__cols">
+      <div class="footer__col"><h4>Shop</h4><a href="shop.html#glosses">Lip Glosses</a><a href="shop.html#skincare">Skincare</a></div>
+      <div class="footer__col"><h4>Kallova</h4><a href="about.html">Our Story</a></div>
+      <div class="footer__col"><h4>Support</h4><a href="cart.html">Your Bag</a><a href="#">Contact</a></div>
+      <div class="footer__col"><h4>Stay in Touch</h4><p>Notes on new shapes and shades — occasionally, never often.</p></div>
+    </div>
+    <div class="footer__bottom"><span>© 2026 Kallova. All rights reserved.</span><span>kallos + tva</span></div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+<script>
+  document.querySelectorAll('.filter-btn').forEach(btn=>{
+    btn.addEventListener('click', ()=>{
+      document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+      btn.classList.add('active');
+      const f = btn.dataset.filter;
+      document.querySelectorAll('.grid-section-title, .grid').forEach(el=>el.style.display='');
+      if(f==='all') return;
+      document.querySelectorAll('[data-group]').forEach(grid=>{
+        const show = grid.dataset.group === f;
+        grid.style.display = show ? '' : 'none';
+        grid.previousElementSibling.style.display = show ? '' : 'none';
+      });
+    });
+  });
+</script>
+</body>
+</html>
